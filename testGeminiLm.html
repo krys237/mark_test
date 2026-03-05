@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expert Marketing Digital 2026 - Formations</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style type="text/tailwindcss">
+        @theme {
+            --color-brand-dark: #0f172a;
+            --color-brand-primary: #3b82f6;
+            --color-plan-green: #10b981;
+            --color-plan-blue: #2563eb;
+            --color-plan-red: #dc2626;
+        }
+        
+        .check-list li {
+            @apply flex items-start gap-3 mb-2;
+        }
+        .check-list i {
+            @apply mt-1 shrink-0;
+        }
+        
+        .modal-overlay {
+            @apply fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 opacity-0 pointer-events-none transition-opacity duration-300;
+        }
+        .modal-overlay.active {
+            @apply opacity-100 pointer-events-auto;
+        }
+        .modal-content {
+            @apply bg-white rounded-2xl shadow-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto transform scale-95 transition-transform duration-300;
+        }
+        .modal-overlay.active .modal-content {
+            @apply scale-100;
+        }
+        
+        .payment-tab {
+            @apply flex-1 py-3 px-4 text-center font-semibold rounded-lg transition-all cursor-pointer border-2 border-transparent;
+        }
+        .payment-tab.active {
+            @apply bg-blue-600 text-white border-blue-600;
+        }
+        .payment-tab:not(.active) {
+            @apply bg-slate-100 text-slate-600 hover:bg-slate-200;
+        }
+        
+        .payment-content {
+            @apply hidden;
+        }
+        .payment-content.active {
+            @apply block;
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased">
+
+    <!-- HERO SECTION -->
+    <header class="relative bg-slate-900 text-white overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-blue-900/50 to-slate-900 z-0"></div>
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80')] opacity-10 bg-cover bg-center z-0"></div>
+        
+        <div class="relative z-10 container mx-auto px-6 py-24 md:py-32 text-center">
+            <div class="inline-block px-4 py-1.5 mb-6 text-xs font-semibold tracking-wider text-blue-300 uppercase bg-blue-900/50 rounded-full border border-blue-700">
+                Marketing Digital 2026
+            </div>
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">
+                DEVENEZ <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-emerald-400">EXPERT</span> EN<br>MARKETING DIGITAL
+            </h1>
+            <p class="text-lg md:text-xl text-slate-300 mb-8 max-w-3xl mx-auto">
+                Le marketing a changé. Les règles de 2026 exigent la maîtrise de l'IA, de la data et de la stratégie. Formez-vous aujourd'hui aux compétences de demain..
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#plans" class="px-8 py-4 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-lg transition-all shadow-lg hover:shadow-blue-500/25 transform hover:-translate-y-1">
+                    Choisir mon plan
+                </a>
+                <a href="#programme" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 border border-slate-600 text-white font-bold rounded-lg transition-all">
+                    Découvrir le programme
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- WHY CHOOSE US -->
+    <section id="programme" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4">Pourquoi choisir nos formations ?</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto rounded"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="p-6 bg-slate-50 rounded-xl border border-slate-100 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-calendar-check"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Programmes 2026</h3>
+                    <p class="text-slate-600">Contenu mis à jour intégrant les dernières tendances et l'Intelligence Artificielle.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="p-6 bg-slate-50 rounded-xl border border-slate-100 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-emerald-100 text-emerald-600 rounded-lg flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Orienté Résultats</h3>
+                    <p class="text-slate-600">Approche 100% pratique avec des cas réels et des outils professionnels.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="p-6 bg-slate-50 rounded-xl border border-slate-100 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-lg flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Adapté au Marché</h3>
+                    <p class="text-slate-600">Formation conçue spécifiquement pour les marchés africains et internationaux.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING PLANS -->
+    <section id="plans" class="py-20 bg-slate-100">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Nos Plans de Formation</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">Que vous soyez débutant, entrepreneur ou professionnel confirmé, nous avons le plan qu'il vous faut.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8 items-start">
+                
+                <!-- PLAN ESSENTIEL (GREEN) -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden border-t-4 border-emerald-500 hover:shadow-xl transition-all relative flex flex-col h-full">
+                    <div class="p-8 pb-4">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-2xl font-bold text-emerald-600">ESSENTIEL</h3>
+                            <i class="fa-solid fa-seedling text-emerald-200 text-3xl"></i>
+                        </div>
+                        <p class="text-sm font-semibold text-slate-500 uppercase tracking-wide mb-2">« De zéro à opérationnel »</p>
+                        <p class="text-slate-600 text-sm mb-6 min-h-[40px]">Idéal pour débutants, entrepreneurs et petites entreprises.</p>
+                        
+                        <div class="mb-6">
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-4xl font-extrabold text-slate-900">200 000</span>
+                                <span class="text-lg font-semibold text-slate-500">XAF</span>
+                            </div>
+                            <p class="text-emerald-600 text-sm font-medium mt-1"><i class="fa-solid fa-check-circle mr-1"></i> Parfait pour commencer</p>
+                        </div>
+                        
+                        <button onclick="openPaymentModal('Essentiel', '200 000 XAF')" class="block w-full py-3 px-4 bg-emerald-500 text-white font-bold text-center rounded-lg hover:bg-emerald-600 transition-colors shadow-lg shadow-emerald-200 cursor-pointer">
+                            <i class="fa-solid fa-shopping-cart mr-2"></i>Je choisis le plan Essentiel
+                        </button>
+                    </div>
+                    
+                    <div class="bg-slate-50 p-8 pt-6 flex-grow border-t border-slate-100">
+                        <h4 class="font-bold text-slate-800 mb-4 flex items-center gap-2">
+                            <span class="bg-emerald-100 text-emerald-600 text-xs px-2 py-1 rounded-full">6 Modules</span>
+                            <span class="text-sm">Inclus :</span>
+                        </h4>
+                        <ul class="text-sm text-slate-600 check-list space-y-3">
+                            <li><i class="fa-solid fa-check text-emerald-500"></i> Fondamentaux marketing digital (2026)</li>
+                            <li><i class="fa-solid fa-check text-emerald-500"></i> Réseaux sociaux (Facebook, Instagram, TikTok,)</li>
+                            <li><i class="fa-solid fa-check text-emerald-500"></i> Création de contenu (texte, visuel, vidéo)</li>
+                            <li><i class="fa-solid fa-check text-emerald-500"></i> SEO – bases du référencement</li>
+                            <li><i class="fa-solid fa-check text-emerald-500"></i> Publicité en ligne (Initiation)</li>
+                            <li><i class="fa-solid fa-check text-emerald-500"></i> Intro à l'IA en marketing</li>
+                        </ul>
+                        
+                        <div class="mt-6 pt-6 border-t border-slate-200">
+                            <p class="text-xs font-bold text-slate-500 uppercase mb-2">Objectifs atteints :</p>
+                            <ul class="text-xs text-slate-500 space-y-1 list-disc pl-4">
+                                <li>Gérer une présence digitale</li>
+                                <li>Créer du contenu engageant</li>
+                                <li>Utiliser l'IA basique</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PLAN PROFESSIONNEL (BLUE - HIGHLIGHTED) -->
+                <div class="bg-white rounded-2xl shadow-2xl overflow-hidden border-t-4 border-blue-600 transform md:-translate-y-4 relative flex flex-col h-full z-10">
+                    <div class="absolute top-0 right-0 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">
+                        POPULAIRE
+                    </div>
+                    <div class="p-8 pb-4">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-2xl font-bold text-blue-600">PROFESSIONNEL</h3>
+                            <i class="fa-solid fa-rocket text-blue-200 text-3xl"></i>
+                        </div>
+                        <p class="text-sm font-semibold text-slate-500 uppercase tracking-wide mb-2">« De praticien à expert »</p>
+                        <p class="text-slate-600 text-sm mb-6 min-h-[40px]">Idéal pour freelances, responsables marketing et PME.</p>
+                        
+                        <div class="mb-6">
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-4xl font-extrabold text-slate-900">300 000</span>
+                                <span class="text-lg font-semibold text-slate-500">XAF</span>
+                            </div>
+                            <p class="text-blue-600 text-sm font-medium mt-1"><i class="fa-solid fa-star mr-1"></i> Le meilleur rapport qualité/prix</p>
+                        </div>
+                        
+                        <button onclick="openPaymentModal('Professionnel', '300 000 XAF')" class="block w-full py-4 px-6 bg-blue-600 text-white font-bold text-center rounded-lg hover:bg-blue-700 shadow-lg shadow-blue-200 transition-all cursor-pointer">
+                            <i class="fa-solid fa-shopping-cart mr-2"></i>Je choisis le plan Pro
+                        </button>
+                    </div>
+                    
+                    <div class="bg-slate-50 p-8 pt-6 flex-grow border-t border-slate-100">
+                        <h4 class="font-bold text-slate-800 mb-4 flex items-center gap-2">
+                            <span class="bg-blue-100 text-blue-600 text-xs px-2 py-1 rounded-full">10 Modules</span>
+                            <span class="text-sm">Tout du plan Essentiel + :</span>
+                        </h4>
+                        <ul class="text-sm text-slate-600 check-list space-y-3">
+                            <li><i class="fa-solid fa-check text-blue-600"></i> Stratégie marketing complète</li>
+                            <li><i class="fa-solid fa-check text-blue-600"></i> Branding & Personal Brand</li>
+                            <li><i class="fa-solid fa-check text-blue-600"></i> Social Media Avancé</li>
+                            <li><i class="fa-solid fa-check text-blue-600"></i> SEO & Référencement Avancé</li>
+                            <li><i class="fa-solid fa-check text-blue-600"></i> Pub Digitale (Meta & Google Ads)</li>
+                            <li><i class="fa-solid fa-check text-blue-600"></i> Email Marketing & Automation</li>
+                            <li><i class="fa-solid fa-check text-blue-600"></i> Data & Analytics (KPI)</li>
+                            <li><i class="fa-solid fa-check text-blue-600"></i> IA & Automatisation Marketing</li>
+                            <li><i class="fa-solid fa-check text-blue-600"></i> Growth Marketing & Tunnels de ventes</li>
+                        </ul>
+                        
+                        <div class="mt-6 pt-6 border-t border-slate-200">
+                            <p class="text-xs font-bold text-slate-500 uppercase mb-2">Objectifs atteints :</p>
+                            <ul class="text-xs text-slate-500 space-y-1 list-disc pl-4">
+                                <li>Exécuter une stratégie performante</li>
+                                <li>Générer leads et ventes</li>
+                                <li>Optimiser via la Data et l'IA</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PLAN EXPERT (RED) -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden border-t-4 border-red-600 hover:shadow-xl transition-all relative flex flex-col h-full">
+                    <div class="absolute top-0 right-0 bg-red-600 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">
+                        PREMIUM
+                    </div>
+                    <div class="p-8 pb-4">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-2xl font-bold text-red-600">EXPERT / ÉLITE</h3>
+                            <i class="fa-solid fa-crown text-red-200 text-3xl"></i>
+                        </div>
+                        <p class="text-sm font-semibold text-slate-500 uppercase tracking-wide mb-2">« Stratégie, IA & Scale »</p>
+                        <p class="text-slate-600 text-sm mb-6 min-h-[40px]">Pour consultants, agences et entreprises ambitieuses.</p>
+                        
+                        <div class="mb-6">
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-4xl font-extrabold text-slate-900">500 000</span>
+                                <span class="text-lg font-semibold text-slate-500">XAF</span>
+                            </div>
+                            <p class="text-red-600 text-sm font-medium mt-1"><i class="fa-solid fa-crown mr-1"></i> Pour dominer le marché</p>
+                        </div>
+                        
+                        <button onclick="openPaymentModal('Expert / Élite', '500 000 XAF')" class="block w-full py-3 px-4 bg-red-600 text-white font-bold text-center rounded-lg hover:bg-red-700 transition-colors shadow-lg shadow-red-200 cursor-pointer">
+                            <i class="fa-solid fa-shopping-cart mr-2"></i>Je choisis le plan Expert
+                        </button>
+                    </div>
+                    
+                    <div class="bg-slate-50 p-8 pt-6 flex-grow border-t border-slate-100">
+                        <h4 class="font-bold text-slate-800 mb-4 flex items-center gap-2">
+                            <span class="bg-red-100 text-red-600 text-xs px-2 py-1 rounded-full">14 Modules</span>
+                            <span class="text-sm">Tout du plan Pro + :</span>
+                        </h4>
+                        <ul class="text-sm text-slate-600 check-list space-y-3">
+                            <li><i class="fa-solid fa-check text-red-600"></i> Stratégie Marketing 360°</li>
+                            <li><i class="fa-solid fa-check text-red-600"></i> Psychologie marketing </li>
+                            <li><i class="fa-solid fa-check text-red-600"></i> Branding Avancé & Storytelling</li>
+                            <li><i class="fa-solid fa-check text-red-600"></i> SEA (IA Pilotée)</li>
+                            <li><i class="fa-solid fa-check text-red-600"></i> Webmaster & UX </li>
+                            <li><i class="fa-solid fa-check text-red-600"></i> Data Marketing & Analytics</li>
+                            <li><i class="fa-solid fa-check text-red-600"></i> IA Générative Avancée</li>
+                            <li><i class="fa-solid fa-check text-red-600"></i> Growth Hacking & Scalabilité</li>
+                            <li><i class="fa-solid fa-check text-red-600"></i> E-commerce & Tunnels Avancés</li>
+                            <li><i class="fa-solid fa-check text-red-600"></i> Audit & Consulting</li>
+                        </ul>
+                        
+                        <div class="mt-6 pt-6 border-t border-slate-200">
+                            <p class="text-xs font-bold text-slate-500 uppercase mb-2">Objectifs atteints :</p>
+                            <ul class="text-xs text-slate-500 space-y-1 list-disc pl-4">
+                                <li>Stratégies haut niveau</li>
+                                <li>Lancer/Gérer une agence</li>
+                                <li>Exploitation totale de l'IA</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPARISON TABLE -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-slate-900 mb-12">Comparatif Rapide</h2>
+            
+            <div class="overflow-x-auto">
+                <table class="w-full max-w-4xl mx-auto border-collapse">
+                    <thead>
+                        <tr class="bg-slate-50 border-b border-slate-200">
+                            <th class="p-4 text-left font-bold text-slate-600">Plan</th>
+                            <th class="p-4 text-center font-bold text-emerald-600">Essentiel</th>
+                            <th class="p-4 text-center font-bold text-blue-600">Professionnel</th>
+                            <th class="p-4 text-center font-bold text-red-600">Expert</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-slate-700">
+                        <tr class="border-b border-slate-100">
+                            <td class="p-4 font-semibold">Prix</td>
+                            <td class="p-4 text-center font-bold text-emerald-600">200 000 XAF</td>
+                            <td class="p-4 text-center font-bold text-blue-600">300 000 XAF</td>
+                            <td class="p-4 text-center font-bold text-red-600">500 000 XAF</td>
+                        </tr>
+                        <tr class="border-b border-slate-100 bg-slate-50">
+                            <td class="p-4 font-semibold">Modules</td>
+                            <td class="p-4 text-center">6</td>
+                            <td class="p-4 text-center">10</td>
+                            <td class="p-4 text-center">14</td>
+                        </tr>
+                        <tr class="border-b border-slate-100">
+                            <td class="p-4 font-semibold">Niveau</td>
+                            <td class="p-4 text-center"><span class="px-2 py-1 bg-emerald-100 text-emerald-700 rounded text-xs">Débutant</span></td>
+                            <td class="p-4 text-center"><span class="px-2 py-1 bg-blue-100 text-blue-700 rounded text-xs">Inter./Avancé</span></td>
+                            <td class="p-4 text-center"><span class="px-2 py-1 bg-red-100 text-red-700 rounded text-xs">Expert</span></td>
+                        </tr>
+                        <tr class="border-b border-slate-100 bg-slate-50">
+                            <td class="p-4 font-semibold">Objectif Principal</td>
+                            <td class="p-4 text-center text-sm">Bases solides</td>
+                            <td class="p-4 text-center text-sm">Autonomie & Perf.</td>
+                            <td class="p-4 text-center text-sm">Leadership & Consulting</td>
+                        </tr>
+                        <tr class="border-b border-slate-100">
+                            <td class="p-4 font-semibold">Support IA</td>
+                            <td class="p-4 text-center text-sm">Introduction</td>
+                            <td class="p-4 text-center text-sm">Pratique</td>
+                            <td class="p-4 text-center text-sm">Avancé / Générative</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- BONUSES & CTA -->
+    <section class="py-20 bg-slate-900 text-white text-center">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-8 text-yellow-400"><i class="fa-solid fa-gift mr-2"></i> Bonus Inclus</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-6 mb-16 max-w-5xl mx-auto">
+                <div class="p-4 bg-slate-800 rounded-lg border border-slate-700">
+                    <i class="fa-solid fa-certificate text-2xl text-blue-400 mb-2"></i>
+                    <p class="text-sm font-semibold">Certificat de fin</p>
+                </div>
+                <div class="p-4 bg-slate-800 rounded-lg border border-slate-700">
+                    <i class="fa-solid fa-briefcase text-2xl text-blue-400 mb-2"></i>
+                    <p class="text-sm font-semibold">Projets réels</p>
+                </div>
+                <div class="p-4 bg-slate-800 rounded-lg border border-slate-700">
+                    <i class="fa-solid fa-user-tie text-2xl text-blue-400 mb-2"></i>
+                    <p class="text-sm font-semibold">Coaching Perso.</p>
+                </div>
+                <div class="p-4 bg-slate-800 rounded-lg border border-slate-700">
+                    <i class="fa-solid fa-users text-2xl text-blue-400 mb-2"></i>
+                    <p class="text-sm font-semibold">Communauté Privée</p>
+                </div>
+                <div class="p-4 bg-slate-800 rounded-lg border border-slate-700">
+                    <i class="fa-solid fa-file-arrow-down text-2xl text-blue-400 mb-2"></i>
+                    <p class="text-sm font-semibold">Supports & Templates</p>
+                </div>
+            </div>
+
+            <div class="max-w-2xl mx-auto bg-gradient-to-r from-blue-600 to-indigo-700 p-8 rounded-2xl shadow-2xl">
+                <h3 class="text-2xl font-bold mb-4">🚀 Prêt à transformer votre avenir digital ?</h3>
+                <p class="mb-8 text-blue-100">Inscription ouverte – places limitées. Laissez vos coordonnées et nous vous contacterons.</p>
+                <button onclick="openInscriptionModal()" class="bg-white text-blue-700 font-bold py-4 px-8 rounded-full shadow-lg hover:bg-slate-100 transition-all transform hover:scale-105 cursor-pointer">
+                    <i class="fa-solid fa-envelope mr-2"></i>JE M'INSCRIS MAINTENANT
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 text-slate-500 py-10 text-center text-sm">
+        <div class="container mx-auto">
+            <p>&copy; 2026 Expert Marketing Digital. Tous droits réservés.</p>
+            <p class="mt-2">Formation adaptée au marché africain et international.</p>
+        </div>
+    </footer>
+
+    <!-- PAYMENT MODAL -->
+    <div id="paymentModal" class="modal-overlay" onclick="closePaymentModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <!-- Header -->
+            <div class="bg-gradient-to-r from-blue-600 to-indigo-700 p-6 text-white">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-xl font-bold mb-1">Finaliser votre inscription</h3>
+                        <p class="text-blue-100 text-sm">Plan <span id="selectedPlanName" class="font-semibold">Professionnel</span></p>
+                    </div>
+                    <button onclick="closePaymentModal()" class="text-white/80 hover:text-white text-2xl cursor-pointer">
+                        <i class="fa-solid fa-times"></i>
+                    </button>
+                </div>
+                <div class="mt-4 bg-white/20 rounded-lg p-3 flex items-center justify-between">
+                    <span class="text-sm">Montant à payer</span>
+                    <span id="selectedPlanPrice" class="text-2xl font-bold">300 000 XAF</span>
+                </div>
+            </div>
+            
+            <!-- Payment Tabs -->
+            <div class="p-6">
+                <p class="text-sm text-slate-600 mb-4 font-medium">Choisissez votre mode de paiement :</p>
+                <div class="flex gap-2 mb-6">
+                    <button class="payment-tab active" onclick="switchPaymentTab('mobile')" id="tab-mobile">
+                        <i class="fa-solid fa-mobile-screen-button mr-1"></i>
+                        <span class="hidden sm:inline">Mobile Money</span>
+                        <span class="sm:hidden">Mobile</span>
+                    </button>
+                    <button class="payment-tab" onclick="switchPaymentTab('bank')" id="tab-bank">
+                        <i class="fa-solid fa-building-columns mr-1"></i>
+                        <span class="hidden sm:inline">Virement</span>
+                        <span class="sm:hidden">Banque</span>
+                    </button>
+                    <button class="payment-tab" onclick="switchPaymentTab('paypal')" id="tab-paypal">
+                        <i class="fa-brands fa-paypal mr-1"></i>
+                        PayPal
+                    </button>
+                </div>
+                
+                <!-- Mobile Money Content -->
+                <div id="content-mobile" class="payment-content active">
+                    <form id="mobilePaymentForm" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-1">Opérateur</label>
+                            <select class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none" required>
+                                <option value="">Sélectionnez un opérateur</option>
+                                <option value="orange">🟠 Orange Money</option>
+                                <option value="mtn">🟡 MTN Mobile Money</option>
+                                <option value="moov">🔵 Moov Money</option>
+                                <option value="wave">🌊 Wave</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-1">Numéro de téléphone</label>
+                            <input type="tel" placeholder="+237 6XX XXX XXX" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-1">Nom complet</label>
+                            <input type="text" placeholder="Votre nom complet" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-1">Email</label>
+                            <input type="email" placeholder="votre@email.com" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none" required>
+                        </div>
+                        <button type="submit" class="w-full py-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-lg transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                            <i class="fa-solid fa-lock"></i>
+                            Payer maintenant
+                        </button>
+                    </form>
+                    <p class="text-xs text-slate-500 mt-3 text-center">
+                        <i class="fa-solid fa-shield-halved mr-1"></i>
+                        Paiement sécurisé. Vous recevrez un SMS de confirmation.
+                    </p>
+                </div>
+                
+                <!-- Bank Transfer Content -->
+                <div id="content-bank" class="payment-content">
+                    <form id="bankPaymentForm" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-1">Nom du titulaire</label>
+                            <input type="text" placeholder="Nom sur la carte/compte" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-1">Numéro de carte</label>
+                            <input type="text" placeholder="1234 5678 9012 3456" maxlength="19" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none" required>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-1">Date d'expiration</label>
+                                <input type="text" placeholder="MM/AA" maxlength="5" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none" required>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-1">CVV</label>
+                                <input type="text" placeholder="123" maxlength="4" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none" required>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-1">Email</label>
+                            <input type="email" placeholder="votre@email.com" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none" required>
+                        </div>
+                        <button type="submit" class="w-full py-4 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-lg transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                            <i class="fa-solid fa-lock"></i>
+                            Payer par carte
+                        </button>
+                    </form>
+                    <div class="flex items-center justify-center gap-4 mt-4 text-slate-400">
+                        <i class="fa-brands fa-cc-visa text-2xl"></i>
+                        <i class="fa-brands fa-cc-mastercard text-2xl"></i>
+                        <i class="fa-solid fa-shield-halved text-xl"></i>
+                    </div>
+                </div>
+                
+                <!-- PayPal Content -->
+                <div id="content-paypal" class="payment-content">
+                    <form id="paypalPaymentForm" class="space-y-4">
+                        <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 text-center mb-4">
+                            <i class="fa-brands fa-paypal text-4xl text-blue-600 mb-2"></i>
+                            <p class="text-sm text-slate-600">Payez en toute sécurité avec votre compte PayPal</p>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-1">Email PayPal</label>
+                            <input type="email" placeholder="votre@email.com" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-1">Nom complet</label>
+                            <input type="text" placeholder="Votre nom complet" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none" required>
+                        </div>
+                        <button type="submit" class="w-full py-4 bg-yellow-500 hover:bg-yellow-600 text-slate-900 font-bold rounded-lg transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                            <i class="fa-brands fa-paypal"></i>
+                            Payer avec PayPal
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- INSCRIPTION MODAL -->
+    <div id="inscriptionModal" class="modal-overlay" onclick="closeInscriptionModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <!-- Header -->
+            <div class="bg-gradient-to-r from-indigo-600 to-purple-700 p-6 text-white">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-xl font-bold mb-1"><i class="fa-solid fa-user-plus mr-2"></i>Inscription</h3>
+                        <p class="text-indigo-100 text-sm">Recevez toutes les informations sur nos formations</p>
+                    </div>
+                    <button onclick="closeInscriptionModal()" class="text-white/80 hover:text-white text-2xl cursor-pointer">
+                        <i class="fa-solid fa-times"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Form -->
+            <div class="p-6">
+                <form id="inscriptionForm" class="space-y-4">
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-1">Prénom *</label>
+                            <input type="text" placeholder="Votre prénom" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-1">Nom *</label>
+                            <input type="text" placeholder="Votre nom" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none" required>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Email *</label>
+                        <input type="email" placeholder="votre@email.com" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none" required>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Téléphone *</label>
+                        <input type="tel" placeholder="+237 6XX XXX XXX" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none" required>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Pays</label>
+                        <select class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none">
+                            <option value="">Sélectionnez votre pays</option>
+                            <option value="cameroun">🇨🇲 Cameroun</option>
+                            <option value="senegal">🇸🇳 Sénégal</option>
+                            <option value="cote-ivoire">🇨🇮 Côte d'Ivoire</option>
+                            <option value="mali">🇲🇱 Mali</option>
+                            <option value="burkina">🇧🇫 Burkina Faso</option>
+                            <option value="togo">🇹🇬 Togo</option>
+                            <option value="benin">🇧🇯 Bénin</option>
+                            <option value="gabon">🇬🇦 Gabon</option>
+                            <option value="congo">🇨🇬 Congo</option>
+                            <option value="rdc">🇨🇩 RDC</option>
+                            <option value="france">🇫🇷 France</option>
+                            <option value="belgique">🇧🇪 Belgique</option>
+                            <option value="canada">🇨🇦 Canada</option>
+                            <option value="autre">🌍 Autre</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Plan qui vous intéresse</label>
+                        <select class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none">
+                            <option value="">Je ne sais pas encore</option>
+                            <option value="essentiel">🟢 Essentiel - 200 000 XAF</option>
+                            <option value="professionnel">🔵 Professionnel - 300 000 XAF</option>
+                            <option value="expert">🔴 Expert / Élite - 500 000 XAF</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Message (optionnel)</label>
+                        <textarea rows="3" placeholder="Dites-nous en plus sur vos objectifs..." class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none resize-none"></textarea>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <input type="checkbox" id="consent" class="mt-1 w-4 h-4 text-indigo-600 border-slate-300 rounded focus:ring-indigo-500" required>
+                        <label for="consent" class="text-sm text-slate-600">J'accepte de recevoir des informations sur les formations par email et téléphone.</label>
+                    </div>
+                    <button type="submit" class="w-full py-4 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-lg transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        Envoyer ma demande
+                    </button>
+                </form>
+                <p class="text-xs text-slate-500 mt-4 text-center">
+                    <i class="fa-solid fa-lock mr-1"></i>
+                    Vos données sont protégées et ne seront jamais partagées.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- SUCCESS MODAL -->
+    <div id="successModal" class="modal-overlay" onclick="closeSuccessModal(event)">
+        <div class="modal-content max-w-md" onclick="event.stopPropagation()">
+            <div class="p-8 text-center">
+                <div class="w-20 h-20 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fa-solid fa-check text-4xl text-emerald-600"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-slate-900 mb-2" id="successTitle">Merci !</h3>
+                <p class="text-slate-600 mb-6" id="successMessage">Votre demande a été envoyée avec succès. Nous vous contacterons très bientôt.</p>
+                <button onclick="closeSuccessModal()" class="px-8 py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-lg transition-colors cursor-pointer">
+                    Fermer
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Payment Modal Functions
+        function openPaymentModal(planName, planPrice) {
+            document.getElementById('selectedPlanName').textContent = planName;
+            document.getElementById('selectedPlanPrice').textContent = planPrice;
+            document.getElementById('paymentModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closePaymentModal(event) {
+            if (event && event.target !== event.currentTarget) return;
+            document.getElementById('paymentModal').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+        
+        // Inscription Modal Functions
+        function openInscriptionModal() {
+            document.getElementById('inscriptionModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeInscriptionModal(event) {
+            if (event && event.target !== event.currentTarget) return;
+            document.getElementById('inscriptionModal').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+        
+        // Success Modal Functions
+        function openSuccessModal(title, message) {
+            document.getElementById('successTitle').textContent = title;
+            document.getElementById('successMessage').textContent = message;
+            document.getElementById('successModal').classList.add('active');
+        }
+        
+        function closeSuccessModal(event) {
+            if (event && event.target !== event.currentTarget) return;
+            document.getElementById('successModal').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+        
+        // Payment Tab Switching
+        function switchPaymentTab(tabName) {
+            // Update tabs
+            document.querySelectorAll('.payment-tab').forEach(tab => tab.classList.remove('active'));
+            document.getElementById('tab-' + tabName).classList.add('active');
+            
+            // Update content
+            document.querySelectorAll('.payment-content').forEach(content => content.classList.remove('active'));
+            document.getElementById('content-' + tabName).classList.add('active');
+        }
+        
+        // Form Submissions
+        document.getElementById('mobilePaymentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            closePaymentModal();
+            setTimeout(() => {
+                openSuccessModal('Paiement initié !', 'Vous allez recevoir un SMS pour confirmer votre paiement Mobile Money. Une fois confirmé, vous recevrez vos accès par email.');
+            }, 300);
+        });
+        
+        document.getElementById('bankPaymentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            closePaymentModal();
+            setTimeout(() => {
+                openSuccessModal('Paiement réussi !', 'Votre paiement par carte a été traité avec succès. Vous recevrez vos accès à la formation par email dans les prochaines minutes.');
+            }, 300);
+        });
+        
+        document.getElementById('paypalPaymentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            closePaymentModal();
+            setTimeout(() => {
+                openSuccessModal('Redirection PayPal', 'Vous allez être redirigé vers PayPal pour finaliser votre paiement. Une fois terminé, vous recevrez vos accès par email.');
+            }, 300);
+        });
+        
+        document.getElementById('inscriptionForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            closeInscriptionModal();
+            setTimeout(() => {
+                openSuccessModal('Inscription reçue !', 'Merci pour votre intérêt ! Notre équipe vous contactera dans les 24h pour discuter de votre projet de formation.');
+            }, 300);
+        });
+        
+        // Close modals with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closePaymentModal();
+                closeInscriptionModal();
+                closeSuccessModal();
+            }
+        });
+    </script>
+
+</body>
+</html>
